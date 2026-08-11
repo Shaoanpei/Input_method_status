@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# PyInstaller 构建产物
+build/
+dist/
+*.log
+
+# 运行时生成
+ime_status.json
+
+# IDE
+.vscode/
+.idea/
